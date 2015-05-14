@@ -2,7 +2,7 @@ There are 3 flume collectors running at UC.
 
 ### IlijaCollector
 collects summary monitoring stream sent by xrootd servers of several sites. These are sent as XML to a UDP port 90930, and collected by a flume instance listening on: hadoop-dev.mwt2.org:9931
-
+The collected information is stored in HDFS (/user/ivukotic/IlijaCollector/)
 Status of the flume service can be seen here: http://hadoop-dev.mwt2.org:34546/metrics
 
 ### CostCollector
