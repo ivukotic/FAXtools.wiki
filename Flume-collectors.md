@@ -1,7 +1,9 @@
 There are 3 flume collectors running at UC.
 
 ### IlijaCollector
-collects summary monitoring stream sent by xrootd servers of several sites. These are sent as XML to a UDP port 90930.
+collects summary monitoring stream sent by xrootd servers of several sites. These are sent as XML to a UDP port 90930, and collected by a flume instance listening on: hadoop-dev.mwt2.org:9931
+
+Status of the flume service can be seen here: http://hadoop-dev.mwt2.org:34546/metrics
 
 ### CostCollector
 HammerCloud based tests of the transfer rates between Analysis queues and FAX endpoints are sent to AMQ, GAE and this flume collector. 
